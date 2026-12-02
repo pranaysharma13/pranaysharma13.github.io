@@ -994,3 +994,14 @@ body:not(.at-cover) .index-nav {
   .work-meta { flex-wrap: wrap; }
   .work-links { flex-direction: row; gap: 1.25rem; margin-top: 0.5; }
 }
+
+/* Title page role line */
+.frontispiece-role {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  letter-spacing: 0.14em;
+  color: var(--walnut);
+  margin: -0.75rem 0 1.5rem;
+  text-wrap: balance;
+}
+.frontispiece-role .nowrap { white-space: nowrap; }
